@@ -1,7 +1,7 @@
 # Prompt Engineering Lab
 
-**Author:** [Your Name] | **Course task:** Generative AI – Task 1 | **Date:** December 2026
-**Model used for all tests:** [fill in: e.g. ChatGPT free / Gemini / Claude free tier]
+**Author:** BHARATH V | **Course task:** Generative AI – Task 1 | **Date:** December 2026
+**Model used for all tests:**
 
 > **Goal:** Write, test and improve prompts for three jobs and measure which version works best, the same way code is tested: same inputs, same rubric, compare scores.
 
